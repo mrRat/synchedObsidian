@@ -1,0 +1,8 @@
+- power up
+- bootloader loads [[linux kernel]]
+- [[linux kernel]] - 
+	- initialize storage system
+	- initialize driver
+	- run first [[userspace]] process [[init]]
+- [[userspace]]
+	- [[init]] starts all services by forking itself

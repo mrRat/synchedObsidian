@@ -1,0 +1,1 @@
+All HW interrupts are vectored to [[Microkernel]]

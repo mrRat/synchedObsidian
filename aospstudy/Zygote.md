@@ -1,0 +1,1 @@
+Android service that starts [[system_server]] and all the android apps

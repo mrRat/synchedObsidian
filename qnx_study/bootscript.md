@@ -1,0 +1,1 @@
+ all apps, drivers and services start

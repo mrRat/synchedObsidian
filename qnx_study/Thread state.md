@@ -1,0 +1,8 @@
+- Blocked
+	- REPLY
+	- MUTEX
+	- RECEIVE
+	- etc
+- Runnable - capable of using CPU
+	- RUNNING
+	- READY

@@ -1,0 +1,1 @@
+By caching each phase in the image build, Docker only reruns steps that have actually changed upon subsequent builds.

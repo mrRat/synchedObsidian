@@ -1,0 +1,1 @@
+Window without resize functionality

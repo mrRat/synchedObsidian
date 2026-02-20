@@ -1,0 +1,1 @@
+Android runtime translates jave to bytecode

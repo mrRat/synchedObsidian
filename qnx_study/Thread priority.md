@@ -1,0 +1,10 @@
+- range is 0(low) to 255(high)
+	- 255 reserved for IPI [[IST]]
+	- 254 for other in-kernel [[IST]]s
+	- 0 for Idle
+- Qnx schedule runnable threads
+	- priority is only for runnable
+	- processes are not considered
+- Scheduling preemptive
+	- higher prio runs insead of lower
+	- not "fair share" or table-driven scheduling

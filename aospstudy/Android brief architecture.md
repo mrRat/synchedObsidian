@@ -1,0 +1,9 @@
+- Apps
+- Andriod API
+- [[Android framework]]
+- [[Android system services]]
+- [[Android RuntTime]]
+- [[HAL]]
+- Linux Native Daemons and Libs
+- Mdified [[linux kernel]]
+	- Binder was added

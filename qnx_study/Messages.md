@@ -1,0 +1,1 @@
+synchronous info between [[Process]]es

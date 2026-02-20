@@ -1,0 +1,2 @@
+- [[Linux boot]]
+- [[Android boot]]

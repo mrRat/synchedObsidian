@@ -1,0 +1,1 @@
+all components(except broadcast receiver) should be declared in AndroidManifest.xml

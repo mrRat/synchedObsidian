@@ -1,0 +1,13 @@
+- FIFO
+	- runs until blocked or preempted
+- RoundRobin
+	- as FIFO but if runs long enough(time slice) it gives gore to the thread with same priority
+- Sporadic
+	- time-based prio changes
+		- priority
+		- low priority
+		- budget - how long we run with priiority
+		- replenishment periond - hew long till new budget(from start of one budget to start of next one)
+- High-prio [[IST]]
+	- used by in-kernel IST
+	- scheduled like FIFO

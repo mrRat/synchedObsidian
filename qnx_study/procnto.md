@@ -1,0 +1,1 @@
+Qnx component that consists of [[Process Manager]] and [[Microkernel]] that shares the same address space

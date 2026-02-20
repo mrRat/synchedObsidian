@@ -1,0 +1,228 @@
+{
+  "main": {
+    "id": "1278f58b6ad595a0",
+    "type": "split",
+    "children": [
+      {
+        "id": "b9842759c1ee0b6e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e00658597a92e080",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "build.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "build"
+            }
+          },
+          {
+            "id": "4fd70e295c9eef3b",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.8.10"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.8.10"
+            }
+          },
+          {
+            "id": "047bb23370e64eee",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "run.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "run"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5b8bd264bb841a0f",
+    "type": "split",
+    "children": [
+      {
+        "id": "dd5ceb9e4e0c2013",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cda5901f3bed4980",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ad8ccb9fc2e1ee5e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "Do",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "880c3a81478c3840",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9436778504252cb9",
+    "type": "split",
+    "children": [
+      {
+        "id": "af4771dfdb8c11e5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5295f6e00ff85cf4",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Container.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Container"
+            }
+          },
+          {
+            "id": "9ab1ece5cd60e9ca",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Container.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Container"
+            }
+          },
+          {
+            "id": "e0e668d7448ba71d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7902356ea1f98f4f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Container.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Container"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "4fd70e295c9eef3b",
+  "lastOpenFiles": [
+    "run.md",
+    "create.md",
+    "CLI.md",
+    "Image.md",
+    "Dockerfile.md",
+    "build.md",
+    "Networking.md",
+    "Create network.md",
+    "Docker Compose.md",
+    "search.md",
+    "ls.md",
+    "Container.md",
+    "docker-compose.yml.md",
+    "None network.md",
+    "Bridge network.md",
+    "stop.md",
+    "Tmpfs mounts.md",
+    "Volume mounts.md",
+    "Welcome.md",
+    "Create volume.md",
+    "Mount a container with tmpfs.md",
+    "Mounts.md",
+    "Mount container with bind.md",
+    "Bind mounts.md",
+    "Mount a container with volume.md",
+    "Inspect volume.md"
+  ]
+}

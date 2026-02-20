@@ -1,0 +1,1 @@
+lists running containers. or with -a lists all containers

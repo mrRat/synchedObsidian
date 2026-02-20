@@ -1,0 +1,9 @@
+- [[Linux boot]] but whe init starts it starts [[Zygote]] process
+- [[Zygote]] 
+	- inits istself
+	- run [[Android RuntTime]]
+	- clone intself as 
+		- [[system_server]]
+		- android services
+		- android apps
+	- 

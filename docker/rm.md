@@ -1,0 +1,1 @@
+removes not active container, or with -f stops and removes

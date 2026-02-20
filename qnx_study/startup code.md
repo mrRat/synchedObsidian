@@ -1,0 +1,4 @@
+- hw initialization
+	- board specific
+	- tells procnto about hw
+	- provides data through system page [[syspage]]
